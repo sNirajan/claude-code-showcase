@@ -1,0 +1,10 @@
+# Never commit real env files; templates are fine.
+.env
+.env.*
+!.env.example
+
+# Claude Code: personal settings and the Stop hook's cache
+.claude/settings.local.json
+.claude/.checks-passed
+
+__pycache__/
